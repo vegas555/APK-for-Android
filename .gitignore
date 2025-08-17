@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+/build/
+local.properties
+**/build/
+**/.DS_Store
+.cxx/
+
+# IntelliJ/Android Studio
+.idea/
+*.iml
+
+# Log
+*.log
+
+# Keystore
+*.keystore
+*.jks
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
